@@ -27,6 +27,8 @@ import SearchSidebar from "./components/SearchSidebar";
 import AjouterProduit from "./pages/Admin/AjouterProduit";
 import Dashboard from "./pages/Admin/Dashboard";
 import AdminLayout from "./layouts/AdminLayout";
+import Produits from "./pages/Admin/produits";
+import ModifierProduit from "./pages/Admin/ModifierProduit";
 
 function App() {
   return (
@@ -74,6 +76,9 @@ function App() {
         <Route path="/admin" element={<AdminLayout />}>
           <Route index element={<Dashboard />} />
           <Route path="ajouterproduit" element={<AjouterProduit />} />
+          <Route path="produits" element={<Produits />} />
+          <Route path="edit/:id" element={<ModifierProduit />} />
+
         </Route>
       </Routes>
     </Router>

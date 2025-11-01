@@ -18,10 +18,10 @@ export const getProduits = async () => {
 };
 
 // Ajouter un produit
-export const addProduit = async (produitData) => {
-    const res = await api.post("/products", produitData);
-    return res.data;
-};
+export const addProduit = (produitData) =>
+    api.post("/products", produitData, {
+        headers: { "Content-Type": "multipart/form-data" },
+    });
 
 // Obtenir un produit par ID
 export const getProduitById = async (id) => {
